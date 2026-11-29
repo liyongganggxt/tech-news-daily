@@ -1,93 +1,93 @@
 {
-  "updated_at": "2026-11-29T00:24:04.342237+00:00",
-  "total": 140,
+  "updated_at": "2026-11-29T07:58:08.714372+00:00",
+  "total": 130,
   "items": [
-    {
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342183+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342174+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "link": "https://tinysfo.com/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342165+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342156+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Connect to a livestream and make a robot toss balls",
-      "link": "https://balltoss.comma.ai/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342147+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "link": "https://archive95.net/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342138+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "link": "https://trost.co/venndetta/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342128+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342118+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "Leaked Rosstat data reveals 500k Russian war dead",
-      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:04.342108+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
     {
       "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
       "link": "https://github.com/Zabaca/peat",
       "description": "",
-      "pubDate": "2026-11-29T00:24:04.342079+00:00",
+      "pubDate": "2026-11-29T07:58:08.714312+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Lua as a Query Language",
+      "link": "https://remy.wang/blog/lua-ql.html",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714294+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Cryptography Incident Review Group",
+      "link": "https://cirg.org/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714280+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714266+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714249+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714230+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "link": "https://github.com/petabyt/clanker-rkqemu",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714215+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "An Update from Lapham's Quarterly",
+      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714199+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714183+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "link": "https://arxiv.org/abs/2609.37693",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:08.714151+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
@@ -96,7 +96,7 @@
       "title": "US attorney general dodges questions about Nvidia investigation",
       "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041177+00:00",
+      "pubDate": "2026-11-29T07:58:08.445613+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -105,7 +105,7 @@
       "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
       "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041168+00:00",
+      "pubDate": "2026-11-29T07:58:08.445598+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -114,7 +114,7 @@
       "title": "EA adds AI-generated John Motson to FC 27 video game",
       "link": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041158+00:00",
+      "pubDate": "2026-11-29T07:58:08.445583+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -123,7 +123,7 @@
       "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
       "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041150+00:00",
+      "pubDate": "2026-11-29T07:58:08.445569+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -132,7 +132,7 @@
       "title": "Musk's plan to send a million SpaceX data satellites into space approved",
       "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041140+00:00",
+      "pubDate": "2026-11-29T07:58:08.445553+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -141,7 +141,7 @@
       "title": "Asia made a big AI bet on Nvidia. What happens now?",
       "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041131+00:00",
+      "pubDate": "2026-11-29T07:58:08.445537+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -150,7 +150,7 @@
       "title": "Why is there a shortage of 'wizard' elevator mechanics?",
       "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041121+00:00",
+      "pubDate": "2026-11-29T07:58:08.445521+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -159,7 +159,7 @@
       "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
       "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041111+00:00",
+      "pubDate": "2026-11-29T07:58:08.445505+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -168,7 +168,7 @@
       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041100+00:00",
+      "pubDate": "2026-11-29T07:58:08.445486+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -177,7 +177,7 @@
       "title": "Pensions and benefits services still down after 'cyber incident'",
       "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-11-29T00:24:01.041074+00:00",
+      "pubDate": "2026-11-29T07:58:08.445456+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -186,7 +186,7 @@
       "title": "Royal Navy orders £142M in minehunting drones from US supplier",
       "link": "https://www.theregister.com/offbeat/2026/11/27/royal-navy-orders-142m-in-minehunting-drones-from-us-supplier/5312291",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953964+00:00",
+      "pubDate": "2026-11-29T07:58:08.357657+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -195,7 +195,7 @@
       "title": "British social security system techies yank services offline following 'cyber incident'",
       "link": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953954+00:00",
+      "pubDate": "2026-11-29T07:58:08.357640+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -204,7 +204,7 @@
       "title": "AI boom leaves network operators waiting up to 18 months for kit",
       "link": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953945+00:00",
+      "pubDate": "2026-11-29T07:58:08.357624+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -213,7 +213,7 @@
       "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
       "link": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953935+00:00",
+      "pubDate": "2026-11-29T07:58:08.357607+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -222,7 +222,7 @@
       "title": "Lloyds and Bank of Scotland apps fall over on payday",
       "link": "https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953925+00:00",
+      "pubDate": "2026-11-29T07:58:08.357591+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -231,7 +231,7 @@
       "title": "UK government rejects national consultation on AI datacenters",
       "link": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953915+00:00",
+      "pubDate": "2026-11-29T07:58:08.357575+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -240,7 +240,7 @@
       "title": "Bill for Birmingham's Oracle debacle reaches £128M",
       "link": "https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953906+00:00",
+      "pubDate": "2026-11-29T07:58:08.357558+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -249,7 +249,7 @@
       "title": "Smartphone shipments face another bleak year before modest 2028 comeback",
       "link": "https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953895+00:00",
+      "pubDate": "2026-11-29T07:58:08.357540+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -258,7 +258,7 @@
       "title": "Unkernel and Trynix just transported computing to 2035",
       "link": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953884+00:00",
+      "pubDate": "2026-11-29T07:58:08.357521+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -267,61 +267,16 @@
       "title": "Quantum: 'Five years, that's all we got…'",
       "link": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.953849+00:00",
+      "pubDate": "2026-11-29T07:58:08.357487+00:00",
       "source": "The Register",
       "category": "IT & Dev",
-      "lang": "en"
-    },
-    {
-      "title": "These budget-friendly security cameras don't have a monthly subscription fee",
-      "link": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:00.095158+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
-      "lang": "en"
-    },
-    {
-      "title": "How far can you track a Samsung SmartTag?",
-      "link": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:00.095148+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
-      "lang": "en"
-    },
-    {
-      "title": "The risks of using alcohol wipes on your laptop screen",
-      "link": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:00.095139+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
-      "lang": "en"
-    },
-    {
-      "title": "The important iCloud security settings you should be using",
-      "link": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:00.095130+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
-      "lang": "en"
-    },
-    {
-      "title": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "link": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/",
-      "description": "",
-      "pubDate": "2026-11-29T00:24:00.095121+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
       "lang": "en"
     },
     {
       "title": "How to get warnings about speed cameras in Android Auto",
       "link": "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.095111+00:00",
+      "pubDate": "2026-11-29T07:58:07.673407+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -330,7 +285,7 @@
       "title": "Common reasons your Apple AirTag will randomly beep",
       "link": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.095102+00:00",
+      "pubDate": "2026-11-29T07:58:07.673391+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -339,7 +294,7 @@
       "title": "Your iPhone's camera can do a lot more than take pictures",
       "link": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.095092+00:00",
+      "pubDate": "2026-11-29T07:58:07.673376+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -348,7 +303,7 @@
       "title": "Why you should consider using your old phone as a smart home remote",
       "link": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.095079+00:00",
+      "pubDate": "2026-11-29T07:58:07.673360+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -357,7 +312,52 @@
       "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
       "link": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
       "description": "",
-      "pubDate": "2026-11-29T00:24:00.095052+00:00",
+      "pubDate": "2026-11-29T07:58:07.673341+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "11 handy ways you can reuse your old iPad",
+      "link": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.673323+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "Are Intel Arc GPUs still worth buying in 2026?",
+      "link": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.673308+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "How long is a new smart TV actually supposed to last?",
+      "link": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.673292+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "The pros and cons of using mechanical vs. membrane keyboards",
+      "link": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.673274+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "5 charging mistakes that could ruin your phone's battery life",
+      "link": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.673241+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -366,7 +366,7 @@
       "title": "Data centers are getting their own natural gas power plants",
       "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953886+00:00",
+      "pubDate": "2026-11-29T07:58:07.555924+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -375,7 +375,7 @@
       "title": "The Download: AI’s gas power boom and a consciousness reality check",
       "link": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953876+00:00",
+      "pubDate": "2026-11-29T07:58:07.555907+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -384,7 +384,7 @@
       "title": "AI is straining America’s open records systems",
       "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953866+00:00",
+      "pubDate": "2026-11-29T07:58:07.555891+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -393,7 +393,7 @@
       "title": "The Download: AI swamping open records, and firefighting for permafrost",
       "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953856+00:00",
+      "pubDate": "2026-11-29T07:58:07.555873+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -402,7 +402,7 @@
       "title": "How data centers are driving a US natural-gas boom",
       "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953845+00:00",
+      "pubDate": "2026-11-29T07:58:07.555857+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -411,7 +411,7 @@
       "title": "The next generation of bionic hands is here—and they can feel",
       "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953835+00:00",
+      "pubDate": "2026-11-29T07:58:07.555822+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -420,7 +420,7 @@
       "title": "The Download: Better bionic hands and AI’s natural-gas boom",
       "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953825+00:00",
+      "pubDate": "2026-11-29T07:58:07.555804+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -429,7 +429,7 @@
       "title": "How cutting-edge prosthetics can help probe the human mind",
       "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953809+00:00",
+      "pubDate": "2026-11-29T07:58:07.555783+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -438,7 +438,7 @@
       "title": "Our 2027 Innovators Under 35 competition is now open",
       "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953798+00:00",
+      "pubDate": "2026-11-29T07:58:07.555765+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -447,34 +447,16 @@
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.953768+00:00",
+      "pubDate": "2026-11-29T07:58:07.555734+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
-      "lang": "en"
-    },
-    {
-      "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
-      "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.833460+00:00",
-      "source": "Wired",
-      "category": "Tech & Science",
-      "lang": "en"
-    },
-    {
-      "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
-      "link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.833448+00:00",
-      "source": "Wired",
-      "category": "Tech & Science",
       "lang": "en"
     },
     {
       "title": "The Best Black Friday Action Camera Deals (2026)",
       "link": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833438+00:00",
+      "pubDate": "2026-11-29T07:58:07.476619+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -483,7 +465,7 @@
       "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
       "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833429+00:00",
+      "pubDate": "2026-11-29T07:58:07.476604+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -492,7 +474,7 @@
       "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
       "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833417+00:00",
+      "pubDate": "2026-11-29T07:58:07.476589+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -501,7 +483,7 @@
       "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
       "link": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833407+00:00",
+      "pubDate": "2026-11-29T07:58:07.476575+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -510,7 +492,7 @@
       "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
       "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833390+00:00",
+      "pubDate": "2026-11-29T07:58:07.476559+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -519,7 +501,7 @@
       "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
       "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833379+00:00",
+      "pubDate": "2026-11-29T07:58:07.476543+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -528,7 +510,7 @@
       "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
       "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833367+00:00",
+      "pubDate": "2026-11-29T07:58:07.476526+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -537,7 +519,25 @@
       "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
       "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.833335+00:00",
+      "pubDate": "2026-11-29T07:58:07.476507+00:00",
+      "source": "Wired",
+      "category": "Tech & Science",
+      "lang": "en"
+    },
+    {
+      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+      "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.476488+00:00",
+      "source": "Wired",
+      "category": "Tech & Science",
+      "lang": "en"
+    },
+    {
+      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+      "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+      "description": "",
+      "pubDate": "2026-11-29T07:58:07.476450+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -546,7 +546,7 @@
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727635+00:00",
+      "pubDate": "2026-11-29T07:58:07.380861+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -555,7 +555,7 @@
       "title": "A month with the iPhone Duo has changed how I use my phone",
       "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727623+00:00",
+      "pubDate": "2026-11-29T07:58:07.380840+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -564,7 +564,7 @@
       "title": "X finally gets parental controls after 20 years",
       "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727612+00:00",
+      "pubDate": "2026-11-29T07:58:07.380807+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -573,7 +573,7 @@
       "title": "Is Alice Huang a spy or not?",
       "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727602+00:00",
+      "pubDate": "2026-11-29T07:58:07.380791+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -582,7 +582,7 @@
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727592+00:00",
+      "pubDate": "2026-11-29T07:58:07.380775+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -591,7 +591,7 @@
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727581+00:00",
+      "pubDate": "2026-11-29T07:58:07.380759+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -600,7 +600,7 @@
       "title": "This new sports app is designed specifically for women’s sports",
       "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727568+00:00",
+      "pubDate": "2026-11-29T07:58:07.380739+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -609,7 +609,7 @@
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727557+00:00",
+      "pubDate": "2026-11-29T07:58:07.380721+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -618,7 +618,7 @@
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727545+00:00",
+      "pubDate": "2026-11-29T07:58:07.380702+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -627,7 +627,7 @@
       "title": "Iran reportedly used Starlink in military operations against U.S.",
       "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.727509+00:00",
+      "pubDate": "2026-11-29T07:58:07.380666+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -636,7 +636,7 @@
       "title": "Google search alternative Kagi launches Gmail rival",
       "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635688+00:00",
+      "pubDate": "2026-11-29T07:58:07.300982+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -645,7 +645,7 @@
       "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
       "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635677+00:00",
+      "pubDate": "2026-11-29T07:58:07.300964+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -654,7 +654,7 @@
       "title": "From minimalist to maximalist: Ars staffers show off their home offices",
       "link": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635666+00:00",
+      "pubDate": "2026-11-29T07:58:07.300947+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -663,7 +663,7 @@
       "title": "Draining peatlands is responsible for a few percent of our global warming",
       "link": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635655+00:00",
+      "pubDate": "2026-11-29T07:58:07.300930+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -672,7 +672,7 @@
       "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
       "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635643+00:00",
+      "pubDate": "2026-11-29T07:58:07.300913+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -681,7 +681,7 @@
       "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
       "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635632+00:00",
+      "pubDate": "2026-11-29T07:58:07.300896+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -690,7 +690,7 @@
       "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
       "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635621+00:00",
+      "pubDate": "2026-11-29T07:58:07.300877+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -699,7 +699,7 @@
       "title": "Intel faced a choice: Give Trump 10% or face the consequences",
       "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635603+00:00",
+      "pubDate": "2026-11-29T07:58:07.300852+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -708,7 +708,7 @@
       "title": "The best Black Friday deals Ars could find",
       "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635592+00:00",
+      "pubDate": "2026-11-29T07:58:07.300814+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -717,106 +717,16 @@
       "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
       "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
       "description": "",
-      "pubDate": "2026-11-29T00:23:59.635561+00:00",
+      "pubDate": "2026-11-29T07:58:07.300780+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
     },
     {
-      "title": "从手腕到雪鞋，运动可穿戴探索下一个可能 | 对话 Heygo",
-      "link": "http://www.geekpark.net/news/374470",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372405+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "Plaud、影石、小红书、Looki......我们发起了一场 AI 硬件圈的年度聚会",
-      "link": "http://www.geekpark.net/news/374487",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372397+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "黄仁勋复职后首次主持全员大会：向员工道歉；iPhone Duo 零部件成本创历代 iPhone 新高；Anthropic 跌破发行价｜极客早知道",
-      "link": "http://www.geekpark.net/news/374500",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372387+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代",
-      "link": "http://www.geekpark.net/news/374532",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372377+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI",
-      "link": "http://www.geekpark.net/news/374536",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372369+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "智谱辟谣 GLM-5.5 延期；特斯拉和 SpaceX 冲刺年底合并；18 家平台完成算法协商，覆盖 2500 万新就业形态劳动者｜极客早知道",
-      "link": "http://www.geekpark.net/news/374546",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372359+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "AI 创作，走过产能竞速之后",
-      "link": "http://www.geekpark.net/news/374584",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372348+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "B 站十几年的家底，在 AI 时代「升值」",
-      "link": "http://www.geekpark.net/news/374593",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372339+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "大厂的应届生名额，正在先让给 AI 预算",
-      "link": "http://www.geekpark.net/news/374601",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372327+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
-      "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
-      "link": "http://www.geekpark.net/news/374621",
-      "description": "",
-      "pubDate": "2026-11-29T00:23:59.372298+00:00",
-      "source": "极客公园",
-      "category": "极客创新",
-      "lang": "zh"
-    },
-    {
       "title": "43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展",
       "link": "https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036472+00:00",
+      "pubDate": "2026-11-29T07:57:23.709572+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -825,7 +735,7 @@
       "title": "捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展",
       "link": "https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036462+00:00",
+      "pubDate": "2026-11-29T07:57:23.709556+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -834,7 +744,7 @@
       "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
       "link": "https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036452+00:00",
+      "pubDate": "2026-11-29T07:57:23.709541+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -843,7 +753,7 @@
       "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
       "link": "https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036440+00:00",
+      "pubDate": "2026-11-29T07:57:23.709523+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -852,7 +762,7 @@
       "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
       "link": "https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036430+00:00",
+      "pubDate": "2026-11-29T07:57:23.709506+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -861,7 +771,7 @@
       "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
       "link": "https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036418+00:00",
+      "pubDate": "2026-11-29T07:57:23.709488+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -870,7 +780,7 @@
       "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
       "link": "https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036407+00:00",
+      "pubDate": "2026-11-29T07:57:23.709470+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -879,7 +789,7 @@
       "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
       "link": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036394+00:00",
+      "pubDate": "2026-11-29T07:57:23.709451+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -888,7 +798,7 @@
       "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
       "link": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036383+00:00",
+      "pubDate": "2026-11-29T07:57:23.709433+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -897,7 +807,7 @@
       "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
       "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-11-29T00:23:52.036353+00:00",
+      "pubDate": "2026-11-29T07:57:23.709401+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -906,7 +816,7 @@
       "title": "翻开 2027， 值得入手的新年日历推荐",
       "link": "https://sspai.com/post/119264",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715428+00:00",
+      "pubDate": "2026-11-29T07:57:22.276089+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -915,7 +825,7 @@
       "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
       "link": "https://sspai.com/post/119560",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715419+00:00",
+      "pubDate": "2026-11-29T07:57:22.276075+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -924,7 +834,7 @@
       "title": "我用AI做了一张两千年的中国历史地图",
       "link": "https://sspai.com/post/117510",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715411+00:00",
+      "pubDate": "2026-11-29T07:57:22.276061+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -933,7 +843,7 @@
       "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
       "link": "https://sspai.com/post/119563",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715403+00:00",
+      "pubDate": "2026-11-29T07:57:22.276047+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -942,7 +852,7 @@
       "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
       "link": "https://sspai.com/post/116773",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715395+00:00",
+      "pubDate": "2026-11-29T07:57:22.276030+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -951,7 +861,7 @@
       "title": "派早报：1Password 确认内部系统遭入侵等",
       "link": "https://sspai.com/post/119632",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715385+00:00",
+      "pubDate": "2026-11-29T07:57:22.276014+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -960,7 +870,7 @@
       "title": "「黑五」值得买：不容错过的 App 和服务优惠",
       "link": "https://sspai.com/post/119601",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715376+00:00",
+      "pubDate": "2026-11-29T07:57:22.275999+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -969,7 +879,7 @@
       "title": "本周看什么 | 最近值得一看的 8 部作品",
       "link": "https://sspai.com/post/119658",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715368+00:00",
+      "pubDate": "2026-11-29T07:57:22.275983+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -978,7 +888,7 @@
       "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
       "link": "https://sspai.com/post/119686",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715358+00:00",
+      "pubDate": "2026-11-29T07:57:22.275962+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -987,100 +897,109 @@
       "title": "「黑五」值得买：不容错过的数码硬件优惠",
       "link": "https://sspai.com/post/119651",
       "description": "",
-      "pubDate": "2026-11-29T00:23:50.715327+00:00",
+      "pubDate": "2026-11-29T07:57:22.275928+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
     },
     {
-      "title": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米",
-      "link": "https://www.ithome.com/1/034/035.htm",
+      "title": "优必选发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”",
+      "link": "https://www.ithome.com/1/034/100.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515582+00:00",
+      "pubDate": "2026-11-29T07:57:17.523119+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
-      "link": "https://www.ithome.com/1/034/036.htm",
+      "title": "索泰推出 Zbox Edge M1658、M1678 迷你主机，酷睿 Ultra 5 335/Ultra 7 365 处理器",
+      "link": "https://www.ithome.com/1/034/101.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515573+00:00",
+      "pubDate": "2026-11-29T07:57:17.523103+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
-      "link": "https://www.ithome.com/1/034/037.htm",
+      "title": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
+      "link": "https://www.ithome.com/1/034/103.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515562+00:00",
+      "pubDate": "2026-11-29T07:57:17.523084+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
-      "link": "https://www.ithome.com/1/034/038.htm",
+      "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
+      "link": "https://www.ithome.com/1/034/109.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515547+00:00",
+      "pubDate": "2026-11-29T07:57:17.523064+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
-      "link": "https://www.ithome.com/1/034/039.htm",
+      "title": "欧洲两家企业达成合作，研究从轨道投放武器的可行性",
+      "link": "https://www.ithome.com/1/034/126.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515538+00:00",
+      "pubDate": "2026-11-29T07:57:17.523048+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
-      "link": "https://www.ithome.com/1/034/040.htm",
+      "title": "直 20 家族再添新成员：我国海军舰载反潜直升机直-20F 抵达珠海，航展期间首次公开亮相",
+      "link": "https://www.ithome.com/1/034/127.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515528+00:00",
+      "pubDate": "2026-11-29T07:57:17.523033+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
-      "link": "https://www.ithome.com/1/034/041.htm",
+      "title": "江波龙：公司企业级存储产品已导入头部互联网企业供应链体系",
+      "link": "https://www.ithome.com/1/034/128.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515517+00:00",
+      "pubDate": "2026-11-29T07:57:17.523015+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
-      "link": "https://www.ithome.com/1/034/042.htm",
+      "title": "Netflix《刺客信条》真人剧集导演承诺：作品将忠于游戏原作世界观",
+      "link": "https://www.ithome.com/1/034/129.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515506+00:00",
+      "pubDate": "2026-11-29T07:57:17.522998+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
-      "link": "https://www.ithome.com/1/034/043.htm",
+      "title": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
+      "link": "https://www.ithome.com/1/034/131.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515496+00:00",
+      "pubDate": "2026-11-29T07:57:17.522981+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布",
-      "link": "https://www.ithome.com/1/034/044.htm",
+      "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+      "link": "https://www.ithome.com/1/034/132.htm",
       "description": "",
-      "pubDate": "2026-11-29T00:23:48.515457+00:00",
+      "pubDate": "2026-11-29T07:57:17.522937+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
+    },
+    {
+      "title": "Almost every great Black Friday deal is still available",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Mond...",
+      "pubDate": "2026-11-28T19:31:07-05:00",
+      "source": "The Verge",
+      "category": "Tech News",
+      "lang": "en"
     },
     {
       "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
@@ -1123,15 +1042,6 @@
       "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
       "description": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date...",
       "pubDate": "2026-11-28T14:15:37-05:00",
-      "source": "The Verge",
-      "category": "Tech News",
-      "lang": "en"
-    },
-    {
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Mond...",
-      "pubDate": "2026-11-28T14:02:24-05:00",
       "source": "The Verge",
       "category": "Tech News",
       "lang": "en"
