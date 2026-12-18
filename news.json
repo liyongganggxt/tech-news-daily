@@ -1,111 +1,102 @@
 {
-  "updated_at": "2026-12-18T02:44:10.297080+00:00",
+  "updated_at": "2026-12-18T09:22:58.612334+00:00",
   "total": 130,
   "items": [
     {
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "link": "https://github.com/tczajka/slow-sort",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.297016+00:00",
+      "pubDate": "2026-12-18T09:22:58.612273+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "link": "https://whiteboard.build/",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.297002+00:00",
+      "pubDate": "2026-12-18T09:22:58.612262+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296986+00:00",
+      "pubDate": "2026-12-18T09:22:58.612251+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "link": "https://www.gr.inc/releases/relic",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296972+00:00",
+      "pubDate": "2026-12-18T09:22:58.612241+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "link": "https://www.workatastartup.com/jobs/131519",
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296957+00:00",
+      "pubDate": "2026-12-18T09:22:58.612228+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296942+00:00",
+      "pubDate": "2026-12-18T09:22:58.612217+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "link": "https://lukstei.com/dsh-plugins/",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296928+00:00",
+      "pubDate": "2026-12-18T09:22:58.612206+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "link": "https://github.com/FedNazar/KittenRed",
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "link": "https://xahidex.com/blog/pgvector-in-production",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296911+00:00",
+      "pubDate": "2026-12-18T09:22:58.612188+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "link": "https://www.pi.website/blog/pi1",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "link": "https://arxiv.org/abs/2612.28743",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296891+00:00",
+      "pubDate": "2026-12-18T09:22:58.612174+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Mathocalypse Tracker",
-      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "link": "https://www.fredrin.com",
       "description": "",
-      "pubDate": "2026-12-18T02:44:10.296855+00:00",
+      "pubDate": "2026-12-18T09:22:58.612144+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "description": "",
-      "pubDate": "2026-12-18T02:44:06.757779+00:00",
-      "source": "BBC Technology",
-      "category": "Global Tech",
       "lang": "en"
     },
     {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757763+00:00",
+      "pubDate": "2026-12-18T09:22:53.227012+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -114,7 +105,7 @@
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757749+00:00",
+      "pubDate": "2026-12-18T09:22:53.227001+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -123,7 +114,7 @@
       "title": "A company has been hacked and my data has been stolen - what should I do?",
       "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757732+00:00",
+      "pubDate": "2026-12-18T09:22:53.226990+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -132,7 +123,7 @@
       "title": "England's esports team crowned champions of Europe",
       "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757717+00:00",
+      "pubDate": "2026-12-18T09:22:53.226978+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -141,7 +132,7 @@
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757703+00:00",
+      "pubDate": "2026-12-18T09:22:53.226967+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -150,7 +141,7 @@
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757687+00:00",
+      "pubDate": "2026-12-18T09:22:53.226955+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -159,16 +150,16 @@
       "title": "Amazon versus Walmart – the race for faster delivery",
       "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757670+00:00",
+      "pubDate": "2026-12-18T09:22:53.226942+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
     },
     {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757647+00:00",
+      "pubDate": "2026-12-18T09:22:53.226926+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -177,43 +168,25 @@
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.757608+00:00",
+      "pubDate": "2026-12-18T09:22:53.226913+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
     },
     {
-      "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
-      "link": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489408+00:00",
-      "source": "The Register",
-      "category": "IT & Dev",
-      "lang": "en"
-    },
-    {
-      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-      "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-      "description": "",
-      "pubDate": "2026-12-18T02:44:06.489392+00:00",
-      "source": "The Register",
-      "category": "IT & Dev",
-      "lang": "en"
-    },
-    {
-      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
-      "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-      "description": "",
-      "pubDate": "2026-12-18T02:44:06.489377+00:00",
-      "source": "The Register",
-      "category": "IT & Dev",
+      "pubDate": "2026-12-18T09:22:53.226885+00:00",
+      "source": "BBC Technology",
+      "category": "Global Tech",
       "lang": "en"
     },
     {
       "title": "Inception joins the ARTEX hacking party",
       "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489362+00:00",
+      "pubDate": "2026-12-18T09:22:53.135946+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -222,7 +195,7 @@
       "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
       "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489347+00:00",
+      "pubDate": "2026-12-18T09:22:53.135935+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -231,7 +204,7 @@
       "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
       "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489333+00:00",
+      "pubDate": "2026-12-18T09:22:53.135924+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -240,7 +213,7 @@
       "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
       "link": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489317+00:00",
+      "pubDate": "2026-12-18T09:22:53.135911+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -249,7 +222,7 @@
       "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
       "link": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489301+00:00",
+      "pubDate": "2026-12-18T09:22:53.135899+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -258,7 +231,7 @@
       "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489282+00:00",
+      "pubDate": "2026-12-18T09:22:53.135886+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -267,43 +240,43 @@
       "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
       "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
       "description": "",
-      "pubDate": "2026-12-18T02:44:06.489244+00:00",
+      "pubDate": "2026-12-18T09:22:53.135872+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
     },
     {
-      "title": "Spotify will let you stream imported audio files on other devices",
-      "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+      "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461656+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
+      "pubDate": "2026-12-18T09:22:53.135859+00:00",
+      "source": "The Register",
+      "category": "IT & Dev",
       "lang": "en"
     },
     {
-      "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-      "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461641+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
+      "pubDate": "2026-12-18T09:22:53.135839+00:00",
+      "source": "The Register",
+      "category": "IT & Dev",
       "lang": "en"
     },
     {
-      "title": "Samsung revealed some techy kitchen appliances ahead of CES",
-      "link": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+      "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+      "link": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461626+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
+      "pubDate": "2026-12-18T09:22:53.135811+00:00",
+      "source": "The Register",
+      "category": "IT & Dev",
       "lang": "en"
     },
     {
       "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
       "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461611+00:00",
+      "pubDate": "2026-12-18T09:22:52.462479+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -312,7 +285,7 @@
       "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
       "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461581+00:00",
+      "pubDate": "2026-12-18T09:22:52.462467+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -321,7 +294,7 @@
       "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
       "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461566+00:00",
+      "pubDate": "2026-12-18T09:22:52.462455+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -330,7 +303,7 @@
       "title": "Here are Apple's 2026 top free iPhone apps in the US",
       "link": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461551+00:00",
+      "pubDate": "2026-12-18T09:22:52.462444+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -339,7 +312,7 @@
       "title": "NYC passes bill limiting Amazon's control over delivery drivers",
       "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461536+00:00",
+      "pubDate": "2026-12-18T09:22:52.462432+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -348,7 +321,7 @@
       "title": "Scout Motors will manufacture an Audi vehicle in the US",
       "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461518+00:00",
+      "pubDate": "2026-12-18T09:22:52.462419+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -357,7 +330,34 @@
       "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
       "link": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.461484+00:00",
+      "pubDate": "2026-12-18T09:22:52.462408+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
+      "link": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
+      "description": "",
+      "pubDate": "2026-12-18T09:22:52.462395+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+      "link": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+      "description": "",
+      "pubDate": "2026-12-18T09:22:52.462380+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
+      "lang": "en"
+    },
+    {
+      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+      "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+      "description": "",
+      "pubDate": "2026-12-18T09:22:52.462350+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -366,7 +366,7 @@
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287788+00:00",
+      "pubDate": "2026-12-18T09:22:52.384139+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -375,7 +375,7 @@
       "title": "Introducing AI @ Work",
       "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287773+00:00",
+      "pubDate": "2026-12-18T09:22:52.384127+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -384,7 +384,7 @@
       "title": "Making data security an advantage in the AI era",
       "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287758+00:00",
+      "pubDate": "2026-12-18T09:22:52.384115+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -393,7 +393,7 @@
       "title": "Modernizing enterprise infrastructure for AI",
       "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287743+00:00",
+      "pubDate": "2026-12-18T09:22:52.384103+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -402,7 +402,7 @@
       "title": "Bots have taken over the internet. The data confirms it",
       "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287729+00:00",
+      "pubDate": "2026-12-18T09:22:52.384091+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -411,7 +411,7 @@
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
       "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287713+00:00",
+      "pubDate": "2026-12-18T09:22:52.384078+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -420,7 +420,7 @@
       "title": "These 10 charts show what changed in AI in 2026",
       "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287695+00:00",
+      "pubDate": "2026-12-18T09:22:52.384050+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -429,7 +429,7 @@
       "title": "Why is the world so worried about China’s control of rare earths?",
       "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287678+00:00",
+      "pubDate": "2026-12-18T09:22:52.384036+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -438,7 +438,7 @@
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287658+00:00",
+      "pubDate": "2026-12-18T09:22:52.384021+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -447,7 +447,7 @@
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.287614+00:00",
+      "pubDate": "2026-12-18T09:22:52.383984+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -456,7 +456,7 @@
       "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
       "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163895+00:00",
+      "pubDate": "2026-12-18T09:22:52.334845+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -465,7 +465,7 @@
       "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
       "link": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163880+00:00",
+      "pubDate": "2026-12-18T09:22:52.334833+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -474,7 +474,7 @@
       "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
       "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163865+00:00",
+      "pubDate": "2026-12-18T09:22:52.334822+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -483,7 +483,7 @@
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163849+00:00",
+      "pubDate": "2026-12-18T09:22:52.334810+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -492,7 +492,7 @@
       "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
       "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163833+00:00",
+      "pubDate": "2026-12-18T09:22:52.334797+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -501,7 +501,7 @@
       "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
       "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163817+00:00",
+      "pubDate": "2026-12-18T09:22:52.334783+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -510,7 +510,7 @@
       "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
       "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163798+00:00",
+      "pubDate": "2026-12-18T09:22:52.334768+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -519,7 +519,7 @@
       "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
       "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163781+00:00",
+      "pubDate": "2026-12-18T09:22:52.334754+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -528,7 +528,7 @@
       "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
       "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163761+00:00",
+      "pubDate": "2026-12-18T09:22:52.334739+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -537,7 +537,7 @@
       "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
       "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.163724+00:00",
+      "pubDate": "2026-12-18T09:22:52.334707+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -546,7 +546,7 @@
       "title": "Google Finance lands on iPhone with a dedicated iOS app",
       "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.000092+00:00",
+      "pubDate": "2026-12-18T09:22:52.257826+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -555,7 +555,7 @@
       "title": "Small pipes could be a big business—if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.000076+00:00",
+      "pubDate": "2026-12-18T09:22:52.257814+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -564,7 +564,7 @@
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.000060+00:00",
+      "pubDate": "2026-12-18T09:22:52.257801+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -573,7 +573,7 @@
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.000043+00:00",
+      "pubDate": "2026-12-18T09:22:52.257787+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -582,7 +582,7 @@
       "title": "Mercor acknowledges customers paused projects after security incident",
       "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.000028+00:00",
+      "pubDate": "2026-12-18T09:22:52.257775+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -591,7 +591,7 @@
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:05.000012+00:00",
+      "pubDate": "2026-12-18T09:22:52.257761+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -600,7 +600,7 @@
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.999996+00:00",
+      "pubDate": "2026-12-18T09:22:52.257749+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -609,7 +609,7 @@
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.999980+00:00",
+      "pubDate": "2026-12-18T09:22:52.257735+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -618,7 +618,7 @@
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.999962+00:00",
+      "pubDate": "2026-12-18T09:22:52.257722+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -627,7 +627,7 @@
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.999925+00:00",
+      "pubDate": "2026-12-18T09:22:52.257688+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -636,7 +636,7 @@
       "title": "Science Corp. is making a \"living\" brain implant",
       "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866148+00:00",
+      "pubDate": "2026-12-18T09:22:52.200169+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -645,7 +645,7 @@
       "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
       "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866131+00:00",
+      "pubDate": "2026-12-18T09:22:52.200157+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -654,7 +654,7 @@
       "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
       "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866113+00:00",
+      "pubDate": "2026-12-18T09:22:52.200144+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -663,7 +663,7 @@
       "title": "Caution: That typeface could be hazardous to your driving",
       "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866097+00:00",
+      "pubDate": "2026-12-18T09:22:52.200131+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -672,7 +672,7 @@
       "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
       "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866081+00:00",
+      "pubDate": "2026-12-18T09:22:52.200119+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -681,7 +681,7 @@
       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866064+00:00",
+      "pubDate": "2026-12-18T09:22:52.200106+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -690,7 +690,7 @@
       "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
       "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866043+00:00",
+      "pubDate": "2026-12-18T09:22:52.200088+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -699,7 +699,7 @@
       "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
       "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866024+00:00",
+      "pubDate": "2026-12-18T09:22:52.200074+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -708,7 +708,7 @@
       "title": "Celebrate the holidays with this nanoscale Christmas tree",
       "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.866006+00:00",
+      "pubDate": "2026-12-18T09:22:52.200046+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -717,34 +717,16 @@
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "description": "",
-      "pubDate": "2026-12-18T02:44:04.865973+00:00",
+      "pubDate": "2026-12-18T09:22:52.200014+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
     },
     {
-      "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
-      "link": "https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign",
-      "description": "",
-      "pubDate": "2026-12-18T02:44:02.083691+00:00",
-      "source": "爱范儿",
-      "category": "数码生活",
-      "lang": "zh"
-    },
-    {
-      "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
-      "link": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
-      "description": "",
-      "pubDate": "2026-12-18T02:44:02.083676+00:00",
-      "source": "爱范儿",
-      "category": "数码生活",
-      "lang": "zh"
-    },
-    {
       "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
       "link": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083660+00:00",
+      "pubDate": "2026-12-18T09:22:31.691767+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -753,7 +735,7 @@
       "title": "民航局回应充电宝新规，我们的充电宝还能上飞机吗？| 附选购攻略",
       "link": "https://www.ifanr.com/1702117?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083645+00:00",
+      "pubDate": "2026-12-18T09:22:31.691755+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -762,7 +744,7 @@
       "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
       "link": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083624+00:00",
+      "pubDate": "2026-12-18T09:22:31.691743+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -771,7 +753,7 @@
       "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
       "link": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083578+00:00",
+      "pubDate": "2026-12-18T09:22:31.691732+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -780,7 +762,7 @@
       "title": "当一首 AI 神曲有了「真人版」…",
       "link": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083562+00:00",
+      "pubDate": "2026-12-18T09:22:31.691720+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -789,7 +771,7 @@
       "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
       "link": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083545+00:00",
+      "pubDate": "2026-12-18T09:22:31.691708+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -798,7 +780,7 @@
       "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
       "link": "https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083526+00:00",
+      "pubDate": "2026-12-18T09:22:31.691696+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -807,43 +789,34 @@
       "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
       "link": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:02.083489+00:00",
+      "pubDate": "2026-12-18T09:22:31.691682+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
     },
     {
-      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-      "link": "https://sspai.com/post/120800",
+      "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "link": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016987+00:00",
-      "source": "少数派",
-      "category": "效率工具",
+      "pubDate": "2026-12-18T09:22:31.691669+00:00",
+      "source": "爱范儿",
+      "category": "数码生活",
       "lang": "zh"
     },
     {
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "link": "https://sspai.com/post/118379",
+      "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "link": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016973+00:00",
-      "source": "少数派",
-      "category": "效率工具",
-      "lang": "zh"
-    },
-    {
-      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-      "link": "https://sspai.com/post/94969",
-      "description": "",
-      "pubDate": "2026-12-18T02:44:01.016959+00:00",
-      "source": "少数派",
-      "category": "效率工具",
+      "pubDate": "2026-12-18T09:22:31.691638+00:00",
+      "source": "爱范儿",
+      "category": "数码生活",
       "lang": "zh"
     },
     {
       "title": "有关后量子加密，你值得了解的这些事",
       "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016947+00:00",
+      "pubDate": "2026-12-18T09:22:30.687629+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -852,7 +825,7 @@
       "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
       "link": "https://sspai.com/post/120876",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016935+00:00",
+      "pubDate": "2026-12-18T09:22:30.687620+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -861,7 +834,7 @@
       "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
       "link": "https://sspai.com/post/120537",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016919+00:00",
+      "pubDate": "2026-12-18T09:22:30.687608+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -870,7 +843,7 @@
       "title": "趁着年底，我们把几款复古周边做成了盲盒",
       "link": "https://sspai.com/post/120850",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016906+00:00",
+      "pubDate": "2026-12-18T09:22:30.687597+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -879,7 +852,7 @@
       "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
       "link": "https://sspai.com/post/120090",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016893+00:00",
+      "pubDate": "2026-12-18T09:22:30.687587+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -888,7 +861,7 @@
       "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
       "link": "https://sspai.com/post/99910",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016877+00:00",
+      "pubDate": "2026-12-18T09:22:30.687576+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -897,97 +870,124 @@
       "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
       "link": "https://sspai.com/post/120954",
       "description": "",
-      "pubDate": "2026-12-18T02:44:01.016844+00:00",
+      "pubDate": "2026-12-18T09:22:30.687566+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
     },
     {
-      "title": "砸 1 亿美元求验证：Anthropic 动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 让人类跑实验",
-      "link": "https://www.ithome.com/1/043/850.htm",
+      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+      "link": "https://sspai.com/post/120946",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864982+00:00",
+      "pubDate": "2026-12-18T09:22:30.687553+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "link": "https://sspai.com/post/119798",
+      "description": "",
+      "pubDate": "2026-12-18T09:22:30.687541+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "link": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "description": "",
+      "pubDate": "2026-12-18T09:22:30.687514+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "泊车辅助系统软件控制策略考虑不充分，广汽丰田召回 50191 辆铂智 3X 汽车",
+      "link": "https://www.ithome.com/1/044/155.htm",
+      "description": "",
+      "pubDate": "2026-12-18T09:22:28.004016+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "“星际之门”迎关键进展，甲骨文给 OpenAI 建的千亿美元级数据中心配套天然气管道获批",
-      "link": "https://www.ithome.com/1/043/853.htm",
+      "title": "因高田气囊安全隐患，丰田中国召回部分进口雷克萨斯 GX460、IS250 等车型并免费更换空气囊气体发生器",
+      "link": "https://www.ithome.com/1/044/158.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864964+00:00",
+      "pubDate": "2026-12-18T09:22:28.004003+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "调查显示：AI 用得越顺手，打工人越怕被觉得“没本事”",
-      "link": "https://www.ithome.com/1/043/867.htm",
+      "title": "消息称荣耀 700 系列累计销量 32.45 万台，今年为数不多完成逆势增长的新机",
+      "link": "https://www.ithome.com/1/044/161.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864948+00:00",
+      "pubDate": "2026-12-18T09:22:28.003989+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "村民都没见过实物：研究人员在巴布亚新几内亚利用热成像无人机成功抓拍珍稀树袋鼠，10 天内记录 54 只",
-      "link": "https://www.ithome.com/1/043/873.htm",
+      "title": "方向盘线束未按规范布线、或引发短路 / 过热，保时捷召回 1789 辆进口 911、Panamera 系列汽车",
+      "link": "https://www.ithome.com/1/044/159.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864928+00:00",
+      "pubDate": "2026-12-18T09:22:28.003963+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "地平线余凯：智驾行业过度营销算力现象正在透支用户信任，呼吁算力回归真实",
-      "link": "https://www.ithome.com/1/043/877.htm",
+      "title": "上海市体育局通报 ChinaGT 上海站撞车起火事故：造成较大不良社会影响，承办方被罚 50 万元",
+      "link": "https://www.ithome.com/1/044/163.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864912+00:00",
+      "pubDate": "2026-12-18T09:22:28.003944+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "小米蓝牙音箱 Pro 新增摩卡红配色：红色机身 + 香槟金镶边，到手 599 元",
-      "link": "https://www.ithome.com/1/043/878.htm",
+      "title": "给 AI 发工资、开银行账户？Anthropic 内部脑洞大开，讨论大模型“打工人”福利",
+      "link": "https://www.ithome.com/1/044/164.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864895+00:00",
+      "pubDate": "2026-12-18T09:22:28.003924+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "工信部：我国生物制造产业总规模突破 1.25 万亿元，生物发酵总产能占全球 70% 以上",
-      "link": "https://www.ithome.com/1/043/887.htm",
+      "title": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能",
+      "link": "https://www.ithome.com/1/044/165.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864876+00:00",
+      "pubDate": "2026-12-18T09:22:28.003903+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "日均惠及 5700 万车次：谷歌“绿灯计划”覆盖百城，路口停车次数暴降 30%",
-      "link": "https://www.ithome.com/1/043/892.htm",
+      "title": "微星发布 4 款多模 QD-OLED 显示器新品，全面采用 RGB 条纹子像素排列",
+      "link": "https://www.ithome.com/1/044/166.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864858+00:00",
+      "pubDate": "2026-12-18T09:22:28.003882+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "小米新款学习平板来了：REDMI Pad 3 正式发售，11 英寸 2.5K LCD 配 10000mAh 大电池，1799 元起",
-      "link": "https://www.ithome.com/1/043/893.htm",
+      "title": "上汽大众傅强：智驾确实有成本，选择“免费 + 普惠 + 兜底”，目前不单独收取软件服务费",
+      "link": "https://www.ithome.com/1/044/167.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864839+00:00",
+      "pubDate": "2026-12-18T09:22:28.003860+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "联力承认 U100R 机箱 12.3\" 副屏套件宣传有误：实际分辨率为 1920×720",
-      "link": "https://www.ithome.com/1/043/894.htm",
+      "title": "消息称 iQOO 阔直板将定位旗舰，评估 18:9 微阔比例、7 英寸 2K 大屏",
+      "link": "https://www.ithome.com/1/044/168.htm",
       "description": "",
-      "pubDate": "2026-12-18T02:43:58.864785+00:00",
+      "pubDate": "2026-12-18T09:22:28.003810+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
