@@ -1,39 +1,12 @@
 {
-  "updated_at": "2026-12-30T03:01:26.170359+00:00",
-  "total": 130,
+  "updated_at": "2026-12-30T10:58:12.384957+00:00",
+  "total": 140,
   "items": [
-    {
-      "title": "5.4M Solar Panels",
-      "link": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:26.170297+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "How Postgres Gets Developed",
-      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:26.170277+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:26.170244+00:00",
-      "source": "Hacker News",
-      "category": "Tech Community",
-      "lang": "en"
-    },
     {
       "title": "Ask HN: Best short but information dense books?",
       "link": "https://news.ycombinator.com/item?id=51109767",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170232+00:00",
+      "pubDate": "2026-12-30T10:58:12.384899+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
@@ -42,7 +15,7 @@
       "title": "String operations are evil",
       "link": "https://boppreh.com/strings",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170220+00:00",
+      "pubDate": "2026-12-30T10:58:12.384891+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
@@ -51,7 +24,7 @@
       "title": "Why is everyone making the same game?",
       "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170210+00:00",
+      "pubDate": "2026-12-30T10:58:12.384883+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
@@ -60,34 +33,61 @@
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170198+00:00",
+      "pubDate": "2026-12-30T10:58:12.384874+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Oooops they did it again",
-      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170186+00:00",
+      "pubDate": "2026-12-30T10:58:12.384864+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "ChatGPT is not your friend",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "link": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170173+00:00",
+      "pubDate": "2026-12-30T10:58:12.384851+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
     },
     {
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "link": "https://github.com/Kaiyao-Ge/vg-api",
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:26.170145+00:00",
+      "pubDate": "2026-12-30T10:58:12.384817+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:12.384808+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:12.384797+00:00",
+      "source": "Hacker News",
+      "category": "Tech Community",
+      "lang": "en"
+    },
+    {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:12.384769+00:00",
       "source": "Hacker News",
       "category": "Tech Community",
       "lang": "en"
@@ -96,7 +96,7 @@
       "title": "Why new US chip controls will be all but impossible to enforce",
       "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918648+00:00",
+      "pubDate": "2026-12-30T10:58:12.161354+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -105,7 +105,7 @@
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918637+00:00",
+      "pubDate": "2026-12-30T10:58:12.161345+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -114,7 +114,7 @@
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918625+00:00",
+      "pubDate": "2026-12-30T10:58:12.161337+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -123,7 +123,7 @@
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918612+00:00",
+      "pubDate": "2026-12-30T10:58:12.161327+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -132,7 +132,7 @@
       "title": "China warns of global economic chaos over US chip law",
       "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918600+00:00",
+      "pubDate": "2026-12-30T10:58:12.161319+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -141,7 +141,7 @@
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918589+00:00",
+      "pubDate": "2026-12-30T10:58:12.161310+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -150,7 +150,7 @@
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918578+00:00",
+      "pubDate": "2026-12-30T10:58:12.161302+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -159,7 +159,7 @@
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918567+00:00",
+      "pubDate": "2026-12-30T10:58:12.161293+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -168,7 +168,7 @@
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918554+00:00",
+      "pubDate": "2026-12-30T10:58:12.161282+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
       "lang": "en"
@@ -177,34 +177,16 @@
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.918525+00:00",
+      "pubDate": "2026-12-30T10:58:12.161253+00:00",
       "source": "BBC Technology",
       "category": "Global Tech",
-      "lang": "en"
-    },
-    {
-      "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-      "link": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:23.796401+00:00",
-      "source": "The Register",
-      "category": "IT & Dev",
-      "lang": "en"
-    },
-    {
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:23.796389+00:00",
-      "source": "The Register",
-      "category": "IT & Dev",
       "lang": "en"
     },
     {
       "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
       "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796378+00:00",
+      "pubDate": "2026-12-30T10:58:12.008347+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -213,7 +195,7 @@
       "title": "Anthropic under fire for hoovering up metadata on Claude users",
       "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796366+00:00",
+      "pubDate": "2026-12-30T10:58:12.008338+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -222,7 +204,7 @@
       "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
       "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796354+00:00",
+      "pubDate": "2026-12-30T10:58:12.008330+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -231,7 +213,7 @@
       "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
       "link": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796341+00:00",
+      "pubDate": "2026-12-30T10:58:12.008320+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -240,7 +222,7 @@
       "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796328+00:00",
+      "pubDate": "2026-12-30T10:58:12.008311+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -249,7 +231,7 @@
       "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796313+00:00",
+      "pubDate": "2026-12-30T10:58:12.008301+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -258,7 +240,7 @@
       "title": "AI-free Haiku OS seeing lots of AI-related activity",
       "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796298+00:00",
+      "pubDate": "2026-12-30T10:58:12.008290+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
@@ -267,25 +249,34 @@
       "title": "Google cries thief as attacker steals code from two AI models",
       "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.796268+00:00",
+      "pubDate": "2026-12-30T10:58:12.008281+00:00",
       "source": "The Register",
       "category": "IT & Dev",
       "lang": "en"
     },
     {
-      "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-      "link": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+      "link": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223858+00:00",
-      "source": "Engadget",
-      "category": "Consumer Tech",
+      "pubDate": "2026-12-30T10:58:12.008270+00:00",
+      "source": "The Register",
+      "category": "IT & Dev",
+      "lang": "en"
+    },
+    {
+      "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+      "link": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:12.008241+00:00",
+      "source": "The Register",
+      "category": "IT & Dev",
       "lang": "en"
     },
     {
       "title": "The meaning behind the little arrow icons on your Android phone",
       "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223846+00:00",
+      "pubDate": "2026-12-30T10:58:10.847268+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -294,7 +285,7 @@
       "title": "Why your GoPro Webcam app won't open and how to fix it",
       "link": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223834+00:00",
+      "pubDate": "2026-12-30T10:58:10.847259+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -303,7 +294,7 @@
       "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
       "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223822+00:00",
+      "pubDate": "2026-12-30T10:58:10.847250+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -312,7 +303,7 @@
       "title": "These 5 MacBook Pro settings can help boost your productivity",
       "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223808+00:00",
+      "pubDate": "2026-12-30T10:58:10.847240+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -321,7 +312,7 @@
       "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
       "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223796+00:00",
+      "pubDate": "2026-12-30T10:58:10.847230+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -330,7 +321,7 @@
       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
       "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223783+00:00",
+      "pubDate": "2026-12-30T10:58:10.847220+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -339,7 +330,7 @@
       "title": "What Apple's iCloud link checks could mean for your security",
       "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223771+00:00",
+      "pubDate": "2026-12-30T10:58:10.847211+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -348,7 +339,7 @@
       "title": "The reason why some USB ports are white",
       "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223758+00:00",
+      "pubDate": "2026-12-30T10:58:10.847201+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
@@ -357,43 +348,25 @@
       "title": "How to block any website on Chrome",
       "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.223729+00:00",
+      "pubDate": "2026-12-30T10:58:10.847191+00:00",
       "source": "Engadget",
       "category": "Consumer Tech",
       "lang": "en"
     },
     {
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "title": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
+      "link": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166278+00:00",
-      "source": "MIT Technology Review",
-      "category": "Deep Tech",
-      "lang": "en"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:23.166250+00:00",
-      "source": "MIT Technology Review",
-      "category": "Deep Tech",
-      "lang": "en"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:23.166235+00:00",
-      "source": "MIT Technology Review",
-      "category": "Deep Tech",
+      "pubDate": "2026-12-30T10:58:10.847165+00:00",
+      "source": "Engadget",
+      "category": "Consumer Tech",
       "lang": "en"
     },
     {
       "title": "The problem with crop-based jet fuel",
       "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166222+00:00",
+      "pubDate": "2026-12-30T10:58:10.716705+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -402,7 +375,7 @@
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166210+00:00",
+      "pubDate": "2026-12-30T10:58:10.716696+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -411,7 +384,7 @@
       "title": "Tiny trackers are unlocking the lives of insects",
       "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166197+00:00",
+      "pubDate": "2026-12-30T10:58:10.716687+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -420,7 +393,7 @@
       "title": "What’s next in space for 2027",
       "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166184+00:00",
+      "pubDate": "2026-12-30T10:58:10.716678+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -429,7 +402,7 @@
       "title": "This invisible light could make indoor air safer",
       "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166172+00:00",
+      "pubDate": "2026-12-30T10:58:10.716668+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -438,7 +411,7 @@
       "title": "Four predictions for cybersecurity in 2027",
       "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166158+00:00",
+      "pubDate": "2026-12-30T10:58:10.716659+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
@@ -447,34 +420,43 @@
       "title": "How will we know when we’ve found life beyond Earth?",
       "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.166127+00:00",
+      "pubDate": "2026-12-30T10:58:10.716650+00:00",
       "source": "MIT Technology Review",
       "category": "Deep Tech",
       "lang": "en"
     },
     {
-      "title": "Everything We Know About the US Attack on Cuba",
-      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107740+00:00",
-      "source": "Wired",
-      "category": "Tech & Science",
+      "pubDate": "2026-12-30T10:58:10.716635+00:00",
+      "source": "MIT Technology Review",
+      "category": "Deep Tech",
       "lang": "en"
     },
     {
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "title": "Here are the climate highs and lows of 2026",
+      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107728+00:00",
-      "source": "Wired",
-      "category": "Tech & Science",
+      "pubDate": "2026-12-30T10:58:10.716625+00:00",
+      "source": "MIT Technology Review",
+      "category": "Deep Tech",
+      "lang": "en"
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.716598+00:00",
+      "source": "MIT Technology Review",
+      "category": "Deep Tech",
       "lang": "en"
     },
     {
       "title": "The Worst Hacks of 2026",
       "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107715+00:00",
+      "pubDate": "2026-12-30T10:58:10.608651+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -483,7 +465,7 @@
       "title": "AT&T Review: Reliable Service, No Frills",
       "link": "https://www.wired.com/review/att-wireless/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107702+00:00",
+      "pubDate": "2026-12-30T10:58:10.608643+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -492,7 +474,7 @@
       "title": "Get Ready for AI in Your Brain",
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107681+00:00",
+      "pubDate": "2026-12-30T10:58:10.608627+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -501,7 +483,7 @@
       "title": "Getting Government Contracts Is the New Government Efficiency",
       "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107669+00:00",
+      "pubDate": "2026-12-30T10:58:10.608619+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -510,7 +492,7 @@
       "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
       "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107656+00:00",
+      "pubDate": "2026-12-30T10:58:10.608610+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -519,7 +501,7 @@
       "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
       "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107642+00:00",
+      "pubDate": "2026-12-30T10:58:10.608599+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -528,7 +510,7 @@
       "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
       "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107627+00:00",
+      "pubDate": "2026-12-30T10:58:10.608589+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -537,7 +519,25 @@
       "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
       "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.107593+00:00",
+      "pubDate": "2026-12-30T10:58:10.608579+00:00",
+      "source": "Wired",
+      "category": "Tech & Science",
+      "lang": "en"
+    },
+    {
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.608568+00:00",
+      "source": "Wired",
+      "category": "Tech & Science",
+      "lang": "en"
+    },
+    {
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.608538+00:00",
       "source": "Wired",
       "category": "Tech & Science",
       "lang": "en"
@@ -546,7 +546,7 @@
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034511+00:00",
+      "pubDate": "2026-12-30T10:58:10.501729+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -555,7 +555,7 @@
       "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
       "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034498+00:00",
+      "pubDate": "2026-12-30T10:58:10.501719+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -564,7 +564,7 @@
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034485+00:00",
+      "pubDate": "2026-12-30T10:58:10.501710+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -573,7 +573,7 @@
       "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
       "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034473+00:00",
+      "pubDate": "2026-12-30T10:58:10.501701+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -582,7 +582,7 @@
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034461+00:00",
+      "pubDate": "2026-12-30T10:58:10.501691+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -591,7 +591,7 @@
       "title": "Why nuclear startups are supersizing their small modular reactors",
       "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034448+00:00",
+      "pubDate": "2026-12-30T10:58:10.501680+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -600,7 +600,7 @@
       "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
       "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034435+00:00",
+      "pubDate": "2026-12-30T10:58:10.501671+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -609,7 +609,7 @@
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034417+00:00",
+      "pubDate": "2026-12-30T10:58:10.501655+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -618,7 +618,7 @@
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034403+00:00",
+      "pubDate": "2026-12-30T10:58:10.501644+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -627,7 +627,7 @@
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:23.034374+00:00",
+      "pubDate": "2026-12-30T10:58:10.501618+00:00",
       "source": "TechCrunch",
       "category": "Startups & Tech",
       "lang": "en"
@@ -636,7 +636,7 @@
       "title": "2026 was the year that AI changed security forever",
       "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960151+00:00",
+      "pubDate": "2026-12-30T10:58:10.426030+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -645,7 +645,7 @@
       "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
       "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960138+00:00",
+      "pubDate": "2026-12-30T10:58:10.426020+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -654,7 +654,7 @@
       "title": "Big scientific publisher down for five days due to cybersecurity incident",
       "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960125+00:00",
+      "pubDate": "2026-12-30T10:58:10.426011+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -663,7 +663,7 @@
       "title": "Why zombie-ant corpses linger longer",
       "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960112+00:00",
+      "pubDate": "2026-12-30T10:58:10.426001+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -672,7 +672,7 @@
       "title": "Scientists turned fish cells into lasers",
       "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960100+00:00",
+      "pubDate": "2026-12-30T10:58:10.425992+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -681,7 +681,7 @@
       "title": "Trump's attempts to prop up coal aren't working",
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960086+00:00",
+      "pubDate": "2026-12-30T10:58:10.425981+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -690,7 +690,7 @@
       "title": "Film Technica: Our top picks for the best films of 2026",
       "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960072+00:00",
+      "pubDate": "2026-12-30T10:58:10.425970+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -699,7 +699,7 @@
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960058+00:00",
+      "pubDate": "2026-12-30T10:58:10.425960+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -708,7 +708,7 @@
       "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
       "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960042+00:00",
+      "pubDate": "2026-12-30T10:58:10.425949+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
@@ -717,25 +717,106 @@
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "description": "",
-      "pubDate": "2026-12-30T03:01:22.960014+00:00",
+      "pubDate": "2026-12-30T10:58:10.425921+00:00",
       "source": "Ars Technica",
       "category": "Tech Analysis",
       "lang": "en"
     },
     {
-      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
-      "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+      "title": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？",
+      "link": "http://www.geekpark.net/news/376029",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757878+00:00",
-      "source": "爱范儿",
-      "category": "数码生活",
+      "pubDate": "2026-12-30T10:58:10.086014+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "自变量，要给造机器人的同行卖「大脑」了",
+      "link": "http://www.geekpark.net/news/376052",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.086006+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
+      "link": "http://www.geekpark.net/news/376057",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085998+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+      "link": "http://www.geekpark.net/news/376058",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085990+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "企业级 Agent 为什么正在批量死亡？",
+      "link": "http://www.geekpark.net/news/376088",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085979+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
+      "link": "http://www.geekpark.net/news/376116",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085970+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」",
+      "link": "http://www.geekpark.net/news/376122",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085960+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
+      "link": "http://www.geekpark.net/news/376140",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085949+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+      "link": "http://www.geekpark.net/news/376141",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085938+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
+      "lang": "zh"
+    },
+    {
+      "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+      "link": "http://www.geekpark.net/news/376172",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:10.085907+00:00",
+      "source": "极客公园",
+      "category": "极客创新",
       "lang": "zh"
     },
     {
       "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
       "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757866+00:00",
+      "pubDate": "2026-12-30T10:57:00.748306+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -744,7 +825,7 @@
       "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
       "link": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757851+00:00",
+      "pubDate": "2026-12-30T10:57:00.748297+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -753,7 +834,7 @@
       "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
       "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757839+00:00",
+      "pubDate": "2026-12-30T10:57:00.748288+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -762,7 +843,7 @@
       "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
       "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757826+00:00",
+      "pubDate": "2026-12-30T10:57:00.748278+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -771,7 +852,7 @@
       "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
       "link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757813+00:00",
+      "pubDate": "2026-12-30T10:57:00.748269+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -780,7 +861,7 @@
       "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
       "link": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757800+00:00",
+      "pubDate": "2026-12-30T10:57:00.748259+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -789,7 +870,7 @@
       "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
       "link": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757787+00:00",
+      "pubDate": "2026-12-30T10:57:00.748249+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -798,7 +879,7 @@
       "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
       "link": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757773+00:00",
+      "pubDate": "2026-12-30T10:57:00.748239+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
@@ -807,52 +888,25 @@
       "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
       "link": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:20.757743+00:00",
+      "pubDate": "2026-12-30T10:57:00.748227+00:00",
       "source": "爱范儿",
       "category": "数码生活",
       "lang": "zh"
     },
     {
-      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-      "link": "https://sspai.com/post/121442",
+      "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266458+00:00",
-      "source": "少数派",
-      "category": "效率工具",
-      "lang": "zh"
-    },
-    {
-      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-      "link": "https://sspai.com/post/121734",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:19.266448+00:00",
-      "source": "少数派",
-      "category": "效率工具",
-      "lang": "zh"
-    },
-    {
-      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
-      "link": "https://sspai.com/post/121230",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:19.266437+00:00",
-      "source": "少数派",
-      "category": "效率工具",
-      "lang": "zh"
-    },
-    {
-      "title": "教育的新目标，绝不是换套题来做",
-      "link": "https://sspai.com/post/121710",
-      "description": "",
-      "pubDate": "2026-12-30T03:01:19.266426+00:00",
-      "source": "少数派",
-      "category": "效率工具",
+      "pubDate": "2026-12-30T10:57:00.748199+00:00",
+      "source": "爱范儿",
+      "category": "数码生活",
       "lang": "zh"
     },
     {
       "title": "派评 | 近期值得关注的 App",
       "link": "https://sspai.com/post/121804",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266416+00:00",
+      "pubDate": "2026-12-30T10:56:59.502155+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -861,7 +915,7 @@
       "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
       "link": "https://sspai.com/post/121835",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266406+00:00",
+      "pubDate": "2026-12-30T10:56:59.502147+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -870,7 +924,7 @@
       "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
       "link": "https://sspai.com/post/120982",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266395+00:00",
+      "pubDate": "2026-12-30T10:56:59.502139+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -879,7 +933,7 @@
       "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
       "link": "https://sspai.com/post/121807",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266384+00:00",
+      "pubDate": "2026-12-30T10:56:59.502131+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -888,7 +942,7 @@
       "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
       "link": "https://sspai.com/post/121846",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266372+00:00",
+      "pubDate": "2026-12-30T10:56:59.502123+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
@@ -897,97 +951,133 @@
       "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
       "link": "https://sspai.com/post/121914",
       "description": "",
-      "pubDate": "2026-12-30T03:01:19.266344+00:00",
+      "pubDate": "2026-12-30T10:56:59.502113+00:00",
       "source": "少数派",
       "category": "效率工具",
       "lang": "zh"
     },
     {
-      "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
-      "link": "https://www.ithome.com/1/049/476.htm",
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "link": "https://sspai.com/post/121562",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857462+00:00",
+      "pubDate": "2026-12-30T10:56:59.502104+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+      "link": "https://sspai.com/post/121876",
+      "description": "",
+      "pubDate": "2026-12-30T10:56:59.502094+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+      "link": "https://sspai.com/post/121770",
+      "description": "",
+      "pubDate": "2026-12-30T10:56:59.502084+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+      "link": "https://sspai.com/post/121517",
+      "description": "",
+      "pubDate": "2026-12-30T10:56:59.502054+00:00",
+      "source": "少数派",
+      "category": "效率工具",
+      "lang": "zh"
+    },
+    {
+      "title": "曝奕境汽车办公地将从武汉迁到成都，“完全独立”进行中",
+      "link": "https://www.ithome.com/1/049/976.htm",
+      "description": "",
+      "pubDate": "2026-12-30T10:56:57.170733+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "消息称三星显示 27\" 面板以 HD 实现 1100Hz，31.5\" 5K 产品支持 180Hz",
-      "link": "https://www.ithome.com/1/049/477.htm",
+      "title": "小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型",
+      "link": "https://www.ithome.com/1/049/970.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857450+00:00",
+      "pubDate": "2026-12-30T10:56:57.170725+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "少点一次鼠标：微软 Edge 浏览器将简化下载流程，可直接弹出“另存为”窗口",
-      "link": "https://www.ithome.com/1/049/478.htm",
+      "title": "摩托罗拉 RAZR 27 折叠手机曝光：3 种配色、高通第五代骁龙 8 芯片",
+      "link": "https://www.ithome.com/1/049/977.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857436+00:00",
+      "pubDate": "2026-12-30T10:56:57.170714+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "Alinea Analytics：《GTA6》销量达 6540 万份，圣诞假期领跑主机游戏销售榜",
-      "link": "https://www.ithome.com/1/049/479.htm",
+      "title": "英特尔 Nova Lake 顶级旗舰 CPU 酷睿 Ultra 9 4990X BFC 跑分曝光：52 核 52 线程，CPU-Z 单核破千",
+      "link": "https://www.ithome.com/1/049/978.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857420+00:00",
+      "pubDate": "2026-12-30T10:56:57.170700+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
-      "link": "https://www.ithome.com/1/049/480.htm",
+      "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+      "link": "https://www.ithome.com/1/049/979.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857409+00:00",
+      "pubDate": "2026-12-30T10:56:57.170688+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
-      "link": "https://www.ithome.com/1/049/481.htm",
+      "title": "经典游戏《传奇》开发商 Wemade 即将易主中国财团，创始人 9200 亿韩元清仓离场",
+      "link": "https://www.ithome.com/1/049/980.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857397+00:00",
+      "pubDate": "2026-12-30T10:56:57.170678+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起",
-      "link": "https://www.ithome.com/1/049/482.htm",
+      "title": "荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac",
+      "link": "https://www.ithome.com/1/049/981.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857382+00:00",
+      "pubDate": "2026-12-30T10:56:57.170665+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
-      "link": "https://www.ithome.com/1/049/498.htm",
+      "title": "最强国产显卡：摩尔线程 MTT S180 初测 3DMark Speedway，跑分接近 RTX 5060",
+      "link": "https://www.ithome.com/1/049/982.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857368+00:00",
+      "pubDate": "2026-12-30T10:56:57.170653+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "小米米家智能净烟机 3 今晚开售：支持燃气浓度监测，国补到手价 2249.1 元",
-      "link": "https://www.ithome.com/1/049/499.htm",
+      "title": "汽车 L2 辅助驾驶首个强制性国标 1 月 1 日起实施：明确三大类产品，厘清责任边界",
+      "link": "https://www.ithome.com/1/049/983.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857353+00:00",
+      "pubDate": "2026-12-30T10:56:57.170642+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
     },
     {
-      "title": "因遭遇多轮网络攻击，美国怀俄明州宣布进入紧急状态",
-      "link": "https://www.ithome.com/1/049/501.htm",
+      "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+      "link": "https://www.ithome.com/1/049/984.htm",
       "description": "",
-      "pubDate": "2026-12-30T03:01:14.857315+00:00",
+      "pubDate": "2026-12-30T10:56:57.170607+00:00",
       "source": "IT之家",
       "category": "科技资讯",
       "lang": "zh"
